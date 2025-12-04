@@ -59,7 +59,6 @@ public class Main{
             }
             time++;
             System.out.println();
-            
         }
             
     sc.close();
