@@ -65,9 +65,10 @@ public class Stack{
                 p.addBase();
             }
             sobrou = p.remover();
-            System.out.print("Discarted cards: ");
+            System.out.print("Discarded cards: ");
             for(int j = 0; j < descartadas.length; j++){
-                System.out.print(descartadas[j] + ", ");
+                System.out.print(descartadas[j]);
+                if(j < descartadas.length - 1) System.out.print(", ");
             }
             System.out.println();
             System.out.println("Remaining card: " + sobrou);
