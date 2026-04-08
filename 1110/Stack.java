@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Stack{
+public class Main{
 
     public static class Pilha{
         Celula topo;
